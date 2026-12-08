@@ -1,0 +1,46 @@
+============================================================
+  ANFR Regulatory News Report | 2026-12-08
+  Total 6 articles | New/updated 0
+============================================================
+
+[OLD] En 2026, l’ANFR s’est mobilisée pour accompagner les grands rendez-vous, populaires comme étatiques
+Date:  | https://www.anfr.fr/liste-actualites/actualite/en-2026-lanfr-sest-mobilisee-pour-accompagner-les-grands-rendez-vous-populaires-comme-etatiques
+FR Summary: En 2026, l'ANFR a activement soutenu 17 grands événements, couvrant des rendez-vous populaires comme le Tour de France et les 24 Heures du Mans, ainsi que des événements étatiques majeurs tels que le Sommet du G7 et la visite du Pape. L'agence a renforcé son implication par rapport à l'année précédente, offrant des dispositifs sur mesure pour garantir le bon déroulement de ces événements.
+EN Summary: In 2026, the ANFR actively supported 17 major events, encompassing popular gatherings like the Tour de France and the 24 Hours of Le Mans, as well as significant state events such as the G7 Summit and the Pope's visit. The agency increased its involvement compared to the previous year, providing tailored solutions to ensure these events ran smoothly.
+KO Summary: 2026년 ANFR은 프랑스 투르와 르망 24시 같은 대중 행사부터 G7 정상회의 및 교황 방문과 같은 주요 국가 행사까지 17개의 대규모 행사를 적극 지원했습니다. ANFR은 전년 대비 참여를 강화했으며, 이러한 행사의 원활한 진행을 위해 맞춤형 지원을 제공했습니다.
+------------------------------------------------------------
+
+[OLD] Licences radiomaritimes : l’ANFR passe aux envois numériques !
+Date:  | https://www.anfr.fr/liste-actualites/actualite/licences-radiomaritimes-lanfr-passe-aux-envois-numeriques
+FR Summary: L'Agence Nationale des Fréquences (ANFR) dématérialise l'envoi des licences radiomaritimes à partir de 2028, passant à une transmission exclusivement électronique. Cette initiative vise à moderniser le service public, à réduire les coûts et l'impact écologique, et invite déjà les titulaires à fournir leur adresse e-mail. Les envois postaux diminueront progressivement jusqu'à cette transition, qui permettra à terme un accès en temps réel à la licence via un compte utilisateur.
+EN Summary: The French National Frequencies Agency (ANFR) is digitizing the sending of maritime radio licenses starting in 2028, moving to an exclusively electronic transmission. This initiative aims to modernize public service, reduce costs and environmental impact, and already encourages license holders to provide their email addresses. Postal mailings will gradually decrease until this transition, which will eventually allow real-time access to the license through a user account.
+KO Summary: 프랑스 국립주파수청(ANFR)은 2028년부터 선박 무선 면허 발송을 전자 방식으로 전환하여 전적으로 전자적인 전송으로 전환할 예정입니다. 이 사업은 공공 서비스 현대화, 비용 절감 및 환경 영향 감소를 목표로 하며, 이미 면허 소지자들에게 이메일 주소 제공을 권고하고 있습니다. 우편 발송은 점진적으로 감소하다가 이 전환을 거치면 사용자 계정을 통해 면허에 실시간으로 접근할 수 있게 될 것입니다.
+------------------------------------------------------------
+
+[OLD] Au 1er décembre 2026, plus de 56 900 sites 5G  et 73 135  sites 4G autorisés par l’ANFR en France
+Date:  | https://www.anfr.fr/liste-actualites/actualite/au-1er-decembre-2026-plus-de-56-900-sites-5g-et-73-135-sites-4g-autorises-par-lanfr-en-france
+FR Summary: Au 1er décembre 2026, l'ANFR a autorisé plus de 56 900 sites 5G et 73 135 sites 4G en France. La majorité des sites 5G autorisés fonctionnent sur des infrastructures existantes, avec un taux de mise en service technique avoisinant les 90%. Le déploiement de la 4G et de la 3G se poursuit également, avec des augmentations notables du nombre de sites opérationnels en novembre.
+EN Summary: As of December 1, 2026, the ANFR has authorized over 56,900 5G sites and 73,135 4G sites in France. The majority of authorized 5G sites operate on existing infrastructure, with a technical operational rate around 90%. The deployment of 4G and 3G networks also continues, showing notable increases in operational sites in November.
+KO Summary: 2026년 12월 1일 기준, 프랑스 ANFR은 56,900개 이상의 5G 사이트와 73,135개의 4G 사이트 운영을 승인했습니다. 승인된 5G 사이트의 대다수는 기존 인프라에서 운영되며, 기술적 운영률은 약 90%입니다. 4G 및 3G 네트워크 구축도 계속 진행 중이며, 11월에는 운영 사이트 수가 눈에 띄게 증가했습니다.
+------------------------------------------------------------
+
+[OLD] Ondes radio : ce que nous apprend la coopération internationale
+Date:  | https://www.anfr.fr/liste-actualites/actualite/ondes-radio-ce-que-nous-apprend-la-cooperation-internationale
+FR Summary: L'ANFR a accueilli la conférence GLORE 2026, réunissant experts internationaux sur l'exposition aux ondes radioélectriques pour structurer la recherche et partager les résultats. La France se distingue par son financement public de la recherche sur ce sujet, via l'ANSES, encourageant les collaborations internationales.
+EN Summary: France's ANFR hosted the 2026 GLORE conference, gathering international experts on radio wave exposure to structure research and share findings. France is unique in its public funding for research in this area, through ANSES, fostering international collaborations.
+KO Summary: 프랑스 ANFR은 전파 노출에 대한 국제 전문가들을 모아 연구를 체계화하고 결과를 공유하는 2026 GLORE 회의를 개최했습니다. 프랑스는 ANSES를 통해 이 분야 연구에 대한 공공 자금 지원을 통해 국제 협력을 장려하며 독보적인 위치를 차지하고 있습니다.
+------------------------------------------------------------
+
+[OLD] Saga CMR-27 - Point 1.6 : Qui aura sa place dans le ciel ?
+Date:  | https://www.anfr.fr/liste-actualites/actualite/saga-cmr-27-point-16-qui-aura-sa-place-dans-le-ciel
+FR Summary: La Conférence mondiale des radiocommunications de 2027 (CMR-27) abordera la question de l'accès équitable aux fréquences satellitaires, notamment les bandes Q/V. Le défi est de concilier les intérêts des acteurs existants avec ceux des nouveaux arrivants, tout en garantissant une utilisation rationnelle et équitable de ces ressources limitées. Deux approches, la coordination internationale basée sur l'ordre d'arrivée et les mécanismes de planification réservant des ressources, coexistent actuellement pour tenter de résoudre ce dilemme.
+EN Summary: The 2027 World Radiocommunication Conference (WRC-27) will address the issue of equitable access to satellite frequencies, particularly the Q/V bands. The challenge lies in balancing the interests of existing players with those of new entrants, while ensuring the rational and fair use of these limited resources. Two approaches, international coordination based on first-come, first-served and planning mechanisms reserving resources, currently coexist to try and resolve this dilemma.
+KO Summary: 2027년 세계 전파 통신 회의(WRC-27)는 특히 Q/V 대역을 포함한 위성 주파수에 대한 공평한 접근 문제를 다룰 예정입니다. 이 문제는 기존 사업자들의 이익과 신규 진입자들의 이익을 조화시키면서, 이 제한된 자원의 합리적이고 공정한 사용을 보장하는 데 있습니다. 선착순에 기반한 국제 조정과 자원을 유보하는 계획 메커니즘이라는 두 가지 접근 방식이 현재 이 딜레마를 해결하기 위해 공존하고 있습니다.
+------------------------------------------------------------
+
+[OLD] Saga CMR-27 - Point 1.5 : Les terminaux satellitaires peuvent-ils émettre sans autorisation ?
+Date:  | https://www.anfr.fr/liste-actualites/actualite/saga-cmr-27-point-15-les-terminaux-satellitaires-peuvent-ils-emettre-sans-autorisation
+FR Summary: La CMR-27 aborde la question des terminaux satellitaires émettant sans autorisation dans un pays, comme le cas Starlink en Iran l'a démontré. La France, coordonnant les discussions européennes, défend l'établissement de règles internationales pour le respect du spectre, tout en s'opposant à des mesures qui excluraient des pays de la zone de service. L'objectif est d'assurer une mise en œuvre effective de l'obligation pour les opérateurs de désactiver les terminaux non autorisés.
+EN Summary: The WRC-27 is addressing the issue of satellite terminals transmitting without authorization in a country, as exemplified by the Starlink case in Iran. France, coordinating European discussions, advocates for international rules to ensure spectrum respect, while opposing measures that would exclude countries from service areas. The goal is to ensure effective implementation of operators' obligation to deactivate unauthorized terminals.
+KO Summary: WRC-27은 이란의 스타링크 사례에서 볼 수 있듯이, 국가의 허가 없이 위성 단말기가 송신하는 문제를 다루고 있습니다. 유럽 논의를 조율하는 프랑스는 스펙트럼 준수를 위한 국제 규칙 수립을 지지하며, 서비스 지역에서 국가를 배제하는 조치에는 반대하고 있습니다. 목표는 운영자가 승인되지 않은 단말기를 비활성화해야 하는 의무의 효과적인 이행을 보장하는 것입니다.
+------------------------------------------------------------
