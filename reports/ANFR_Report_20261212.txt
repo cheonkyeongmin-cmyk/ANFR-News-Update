@@ -1,0 +1,46 @@
+============================================================
+  ANFR Regulatory News Report | 2026-12-12
+  Total 6 articles | New/updated 1
+============================================================
+
+[NEW] Fin de la campagne de renouvellement des autorisations d’utilisation de fréquences des réseaux PMR Arcep
+Date:  | https://www.anfr.fr/liste-actualites/actualite/fin-de-la-campagne-de-renouvellement-des-autorisations-dutilisation-de-frequences-des-reseaux-pmr-arcep
+FR Summary: La campagne de renouvellement des autorisations d'utilisation des fréquences pour les réseaux de radiocommunication privée (PMR) lancée par l'Arcep est terminée. Plus de 3 400 dossiers ont vu leurs autorisations prolongées pour les cinq prochaines années, essentielles à la mise en œuvre des communications professionnelles. Les bénéficiaires ont été notifiés par email pour récupérer leurs nouvelles autorisations via l'application SURF.
+EN Summary: The French regulatory authority Arcep has concluded its campaign to renew frequency usage authorizations for Private Mobile Radio (PMR) networks. Over 3,400 authorizations have been extended for the next five years, which are crucial for implementing professional voice and data communications. Holders have been notified via email to retrieve their new authorizations through the SURF application.
+KO Summary: 프랑스 통신 규제 기관인 Arcep은 개인 이동 무선(PMR) 네트워크 주파수 사용 허가 갱신 캠페인을 마쳤습니다. 3,400건 이상의 허가가 향후 5년간 연장되었으며, 이는 전문 음성 및 데이터 통신 구현에 필수적입니다. 허가 소지자들은 SURF 애플리케이션을 통해 새로운 허가를 받을 수 있도록 이메일로 통지받았습니다.
+------------------------------------------------------------
+
+[OLD] CMR-27 : l'ANFR dévoile les positions françaises lors de son 14e Atelier des fréquences
+Date:  | https://www.anfr.fr/liste-actualites/actualite/cmr-27-lanfr-devoile-les-positions-francaises-lors-de-son-14e-atelier-des-frequences
+FR Summary: L'ANFR a organisé son 14e Atelier des fréquences pour présenter les positions françaises en vue de la Conférence mondiale des radiocommunications de 2027 (CMR-27). La France travaille à définir ses positions, notamment sur les liaisons inter-satellites et les communications directes satellite-smartphone, en coordination avec les propositions européennes. Les décisions de la CMR-27 détermineront le cadre international de la gestion des fréquences pour les années à venir.
+EN Summary: The ANFR held its 14th Frequency Workshop to present France's positions for the upcoming 2027 World Radiocommunication Conference (WRC-27). France is actively defining its stance on issues like inter-satellite links and direct satellite-to-smartphone communications, coordinating with European proposals. The outcomes of WRC-27 will shape the international frequency management framework for the coming years.
+KO Summary: ANFR은 2027년 세계 전파 통신 회의(WRC-27)를 앞두고 프랑스의 입장을 발표하기 위해 제14차 주파수 워크숍을 개최했습니다. 프랑스는 위성 간 링크 및 위성-스마트폰 직접 통신과 같은 문제에 대한 입장을 유럽의 제안과 조율하여 적극적으로 정의하고 있습니다. WRC-27의 결정은 향후 국제 주파수 관리 프레임워크를 형성할 것입니다.
+------------------------------------------------------------
+
+[OLD] En 2026, l’ANFR s’est mobilisée pour accompagner les grands rendez-vous, populaires comme étatiques
+Date:  | https://www.anfr.fr/liste-actualites/actualite/en-2026-lanfr-sest-mobilisee-pour-accompagner-les-grands-rendez-vous-populaires-comme-etatiques
+FR Summary: En 2026, l'ANFR a activement soutenu 17 grands événements, couvrant des rendez-vous populaires comme le Tour de France et les 24 Heures du Mans, ainsi que des événements étatiques majeurs tels que le Sommet du G7 et la visite du Pape. L'agence a renforcé son implication par rapport à l'année précédente, offrant des dispositifs sur mesure pour garantir le bon déroulement de ces événements.
+EN Summary: In 2026, the ANFR actively supported 17 major events, encompassing popular gatherings like the Tour de France and the 24 Hours of Le Mans, as well as significant state events such as the G7 Summit and the Pope's visit. The agency increased its involvement compared to the previous year, providing tailored solutions to ensure these events ran smoothly.
+KO Summary: 2026년 ANFR은 프랑스 투르와 르망 24시 같은 대중 행사부터 G7 정상회의 및 교황 방문과 같은 주요 국가 행사까지 17개의 대규모 행사를 적극 지원했습니다. ANFR은 전년 대비 참여를 강화했으며, 이러한 행사의 원활한 진행을 위해 맞춤형 지원을 제공했습니다.
+------------------------------------------------------------
+
+[OLD] Licences radiomaritimes : l’ANFR passe aux envois numériques !
+Date:  | https://www.anfr.fr/liste-actualites/actualite/licences-radiomaritimes-lanfr-passe-aux-envois-numeriques
+FR Summary: L'Agence Nationale des Fréquences (ANFR) dématérialise l'envoi des licences radiomaritimes à partir de 2028, passant à une transmission exclusivement électronique. Cette initiative vise à moderniser le service public, à réduire les coûts et l'impact écologique, et invite déjà les titulaires à fournir leur adresse e-mail. Les envois postaux diminueront progressivement jusqu'à cette transition, qui permettra à terme un accès en temps réel à la licence via un compte utilisateur.
+EN Summary: The French National Frequencies Agency (ANFR) is digitizing the sending of maritime radio licenses starting in 2028, moving to an exclusively electronic transmission. This initiative aims to modernize public service, reduce costs and environmental impact, and already encourages license holders to provide their email addresses. Postal mailings will gradually decrease until this transition, which will eventually allow real-time access to the license through a user account.
+KO Summary: 프랑스 국립주파수청(ANFR)은 2028년부터 선박 무선 면허 발송을 전자 방식으로 전환하여 전적으로 전자적인 전송으로 전환할 예정입니다. 이 사업은 공공 서비스 현대화, 비용 절감 및 환경 영향 감소를 목표로 하며, 이미 면허 소지자들에게 이메일 주소 제공을 권고하고 있습니다. 우편 발송은 점진적으로 감소하다가 이 전환을 거치면 사용자 계정을 통해 면허에 실시간으로 접근할 수 있게 될 것입니다.
+------------------------------------------------------------
+
+[OLD] Au 1er décembre 2026, plus de 56 900 sites 5G  et 73 135  sites 4G autorisés par l’ANFR en France
+Date:  | https://www.anfr.fr/liste-actualites/actualite/au-1er-decembre-2026-plus-de-56-900-sites-5g-et-73-135-sites-4g-autorises-par-lanfr-en-france
+FR Summary: Au 1er décembre 2026, l'ANFR a autorisé plus de 56 900 sites 5G et 73 135 sites 4G en France. La majorité des sites 5G autorisés fonctionnent sur des infrastructures existantes, avec un taux de mise en service technique avoisinant les 90%. Le déploiement de la 4G et de la 3G se poursuit également, avec des augmentations notables du nombre de sites opérationnels en novembre.
+EN Summary: As of December 1, 2026, the ANFR has authorized over 56,900 5G sites and 73,135 4G sites in France. The majority of authorized 5G sites operate on existing infrastructure, with a technical operational rate around 90%. The deployment of 4G and 3G networks also continues, showing notable increases in operational sites in November.
+KO Summary: 2026년 12월 1일 기준, 프랑스 ANFR은 56,900개 이상의 5G 사이트와 73,135개의 4G 사이트 운영을 승인했습니다. 승인된 5G 사이트의 대다수는 기존 인프라에서 운영되며, 기술적 운영률은 약 90%입니다. 4G 및 3G 네트워크 구축도 계속 진행 중이며, 11월에는 운영 사이트 수가 눈에 띄게 증가했습니다.
+------------------------------------------------------------
+
+[OLD] Ondes radio : ce que nous apprend la coopération internationale
+Date:  | https://www.anfr.fr/liste-actualites/actualite/ondes-radio-ce-que-nous-apprend-la-cooperation-internationale
+FR Summary: L'ANFR a accueilli la conférence GLORE 2026, réunissant experts internationaux sur l'exposition aux ondes radioélectriques pour structurer la recherche et partager les résultats. La France se distingue par son financement public de la recherche sur ce sujet, via l'ANSES, encourageant les collaborations internationales.
+EN Summary: France's ANFR hosted the 2026 GLORE conference, gathering international experts on radio wave exposure to structure research and share findings. France is unique in its public funding for research in this area, through ANSES, fostering international collaborations.
+KO Summary: 프랑스 ANFR은 전파 노출에 대한 국제 전문가들을 모아 연구를 체계화하고 결과를 공유하는 2026 GLORE 회의를 개최했습니다. 프랑스는 ANSES를 통해 이 분야 연구에 대한 공공 자금 지원을 통해 국제 협력을 장려하며 독보적인 위치를 차지하고 있습니다.
+------------------------------------------------------------
