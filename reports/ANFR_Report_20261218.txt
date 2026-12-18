@@ -1,0 +1,46 @@
+============================================================
+  ANFR Regulatory News Report | 2026-12-18
+  Total 6 articles | New/updated 1
+============================================================
+
+[NEW] L’ANFR lance son Observatoire des radiocommunications professionnelles (PMR)
+Date:  | https://www.anfr.fr/liste-actualites/actualite/lanfr-lance-son-observatoire-des-radiocommunications-professionnelles-pmr
+FR Summary: L'ANFR a lancé son Observatoire des radiocommunications professionnelles (PMR) pour visualiser l'utilisation des fréquences dédiées en France. Cet outil aide les entreprises et services publics à prendre des décisions concernant le déploiement de systèmes de radiocommunication, en montrant la répartition géographique des fréquences et les schémas d'autorisation. L'observatoire révèle que plus de 22 000 réseaux PMR sont actuellement en service, majoritairement des réseaux à fréquences assignées.
+EN Summary: The ANFR has launched its Professional Mobile Radio (PMR) Observatory to visualize the use of dedicated frequencies in France. This tool assists businesses and public services in making decisions about deploying radiocommunication systems by showing the geographic distribution of frequencies and authorization schemes. The observatory reveals that over 22,000 PMR networks are currently in operation, predominantly assigned-frequency networks.
+KO Summary: ANFR은 프랑스 내 전용 주파수 사용을 시각화하기 위한 전문 모바일 라디오(PMR) 관측소를 출범시켰습니다. 이 도구는 주파수 및 허가 방식의 지리적 분포를 보여줌으로써 기업 및 공공 서비스가 무선 통신 시스템 배포에 관한 결정을 내리는 데 도움을 줍니다. 관측소에 따르면 현재 22,000개 이상의 PMR 네트워크가 운영 중이며, 대부분 할당 주파수 네트워크입니다.
+------------------------------------------------------------
+
+[OLD] La loi « résilience » renforce le rôle de l’ANFR dans la gestion et le contrôle du spectre
+Date:  | https://www.anfr.fr/liste-actualites/actualite/la-loi-resilience-renforce-le-role-de-lanfr-dans-la-gestion-et-le-controle-du-spectre
+FR Summary: La loi "résilience" renforce les missions de l'ANFR dans la gestion du spectre radioélectrique, notamment en luttant contre les brouillages et en encadrant les fréquences satellitaires. Elle alourdit significativement les sanctions pénales pour les auteurs de brouillages, pouvant aller jusqu'à 3 ans de prison et 75 000 euros d'amende, voire 5 ans et 150 000 euros pour les cas les plus graves. Ce renforcement vise à protéger une ressource stratégique pour la souveraineté nationale face à l'augmentation des usages sans fil.
+EN Summary: The "resilience" law strengthens the ANFR's missions in managing the radio spectrum, particularly in combating jamming and regulating satellite frequencies. It significantly increases criminal penalties for jamming offenders, with sentences up to 3 years in prison and €75,000 fines, or even 5 years and €150,000 for the most serious cases. This reinforcement aims to protect a strategic resource for national sovereignty amidst increasing wireless usage.
+KO Summary: "복원력"법은 전파 스펙트럼 관리에 대한 ANFR의 임무를 강화하며, 특히 재밍 방지 및 위성 주파수 규제에 중점을 둡니다. 이 법은 재밍 가해자에 대한 형사 처벌을 대폭 강화하여, 최고 3년의 징역과 75,000유로의 벌금, 가장 심각한 경우에는 5년의 징역과 15만 유로의 벌금까지 부과할 수 있습니다. 이러한 강화는 무선 사용 증가 추세 속에서 국가 주권의 전략적 자원을 보호하기 위한 것입니다.
+------------------------------------------------------------
+
+[OLD] Mise à jour du smartphone Nothing Phone 3A (A059) à la suite d’une non-conformité liée au contrôle parental
+Date:  | https://www.anfr.fr/liste-actualites/actualite/mise-a-jour-du-smartphone-nothing-phone-3a-a059-a-la-suite-dune-non-conformite-liee-au-controle-parental
+FR Summary: L'ANFR a constaté que le smartphone Nothing Phone 3A (A059) ne proposait pas l'activation du contrôle parental hors ligne pour les mineurs de 15 ans ou plus lors de sa première mise en service, en violation de la loi. Nothing a depuis corrigé ce défaut avec une mise à jour logicielle, rendant le contrôle parental désormais proposé et activable pour tous les utilisateurs mineurs, y compris hors ligne. L'ANFR recommande aux utilisateurs de vérifier la mise à jour de leur appareil.
+EN Summary: The ANFR found that the Nothing Phone 3A (A059) smartphone did not offer the activation of parental controls offline for minors aged 15 or older upon initial setup, which violated the law. Nothing has since corrected this flaw with a software update, ensuring parental controls are now offered and can be activated for all minor users, including offline. The ANFR advises users to check for the update on their device.
+KO Summary: ANFR은 Nothing Phone 3A(A059) 스마트폰이 초기 설정 시 15세 이상 미성년자에게 오프라인 자녀 보호 기능 활성화를 제공하지 않아 법규를 위반했다고 밝혔습니다. Nothing은 이후 소프트웨어 업데이트로 이 결함을 수정하여 이제 모든 미성년 사용자에게 오프라인에서도 자녀 보호 기능을 제공하고 활성화할 수 있도록 했습니다. ANFR은 사용자들에게 기기 업데이트를 확인할 것을 권장합니다.
+------------------------------------------------------------
+
+[OLD] Fin de la campagne de renouvellement des autorisations d’utilisation de fréquences des réseaux PMR Arcep
+Date:  | https://www.anfr.fr/liste-actualites/actualite/fin-de-la-campagne-de-renouvellement-des-autorisations-dutilisation-de-frequences-des-reseaux-pmr-arcep
+FR Summary: La campagne de renouvellement des autorisations d'utilisation des fréquences pour les réseaux de radiocommunication privée (PMR) lancée par l'Arcep est terminée. Plus de 3 400 dossiers ont vu leurs autorisations prolongées pour les cinq prochaines années, essentielles à la mise en œuvre des communications professionnelles. Les bénéficiaires ont été notifiés par email pour récupérer leurs nouvelles autorisations via l'application SURF.
+EN Summary: The French regulatory authority Arcep has concluded its campaign to renew frequency usage authorizations for Private Mobile Radio (PMR) networks. Over 3,400 authorizations have been extended for the next five years, which are crucial for implementing professional voice and data communications. Holders have been notified via email to retrieve their new authorizations through the SURF application.
+KO Summary: 프랑스 통신 규제 기관인 Arcep은 개인 이동 무선(PMR) 네트워크 주파수 사용 허가 갱신 캠페인을 마쳤습니다. 3,400건 이상의 허가가 향후 5년간 연장되었으며, 이는 전문 음성 및 데이터 통신 구현에 필수적입니다. 허가 소지자들은 SURF 애플리케이션을 통해 새로운 허가를 받을 수 있도록 이메일로 통지받았습니다.
+------------------------------------------------------------
+
+[OLD] CMR-27 : l'ANFR dévoile les positions françaises lors de son 14e Atelier des fréquences
+Date:  | https://www.anfr.fr/liste-actualites/actualite/cmr-27-lanfr-devoile-les-positions-francaises-lors-de-son-14e-atelier-des-frequences
+FR Summary: L'ANFR a organisé son 14e Atelier des fréquences pour présenter les positions françaises en vue de la Conférence mondiale des radiocommunications de 2027 (CMR-27). La France travaille à définir ses positions, notamment sur les liaisons inter-satellites et les communications directes satellite-smartphone, en coordination avec les propositions européennes. Les décisions de la CMR-27 détermineront le cadre international de la gestion des fréquences pour les années à venir.
+EN Summary: The ANFR held its 14th Frequency Workshop to present France's positions for the upcoming 2027 World Radiocommunication Conference (WRC-27). France is actively defining its stance on issues like inter-satellite links and direct satellite-to-smartphone communications, coordinating with European proposals. The outcomes of WRC-27 will shape the international frequency management framework for the coming years.
+KO Summary: ANFR은 2027년 세계 전파 통신 회의(WRC-27)를 앞두고 프랑스의 입장을 발표하기 위해 제14차 주파수 워크숍을 개최했습니다. 프랑스는 위성 간 링크 및 위성-스마트폰 직접 통신과 같은 문제에 대한 입장을 유럽의 제안과 조율하여 적극적으로 정의하고 있습니다. WRC-27의 결정은 향후 국제 주파수 관리 프레임워크를 형성할 것입니다.
+------------------------------------------------------------
+
+[OLD] En 2026, l’ANFR s’est mobilisée pour accompagner les grands rendez-vous, populaires comme étatiques
+Date:  | https://www.anfr.fr/liste-actualites/actualite/en-2026-lanfr-sest-mobilisee-pour-accompagner-les-grands-rendez-vous-populaires-comme-etatiques
+FR Summary: En 2026, l'ANFR a activement soutenu 17 grands événements, couvrant des rendez-vous populaires comme le Tour de France et les 24 Heures du Mans, ainsi que des événements étatiques majeurs tels que le Sommet du G7 et la visite du Pape. L'agence a renforcé son implication par rapport à l'année précédente, offrant des dispositifs sur mesure pour garantir le bon déroulement de ces événements.
+EN Summary: In 2026, the ANFR actively supported 17 major events, encompassing popular gatherings like the Tour de France and the 24 Hours of Le Mans, as well as significant state events such as the G7 Summit and the Pope's visit. The agency increased its involvement compared to the previous year, providing tailored solutions to ensure these events ran smoothly.
+KO Summary: 2026년 ANFR은 프랑스 투르와 르망 24시 같은 대중 행사부터 G7 정상회의 및 교황 방문과 같은 주요 국가 행사까지 17개의 대규모 행사를 적극 지원했습니다. ANFR은 전년 대비 참여를 강화했으며, 이러한 행사의 원활한 진행을 위해 맞춤형 지원을 제공했습니다.
+------------------------------------------------------------
