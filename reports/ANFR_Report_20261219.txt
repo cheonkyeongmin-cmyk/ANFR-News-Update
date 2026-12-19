@@ -1,9 +1,9 @@
 ============================================================
   ANFR Regulatory News Report | 2026-12-19
-  Total 6 articles | New/updated 1
+  Total 6 articles | New/updated 0
 ============================================================
 
-[NEW] Mise à jour de la console PlayStation 5 Pro pour faciliter l’activation du contrôle parental
+[OLD] Mise à jour de la console PlayStation 5 Pro pour faciliter l’activation du contrôle parental
 Date:  | https://www.anfr.fr/liste-actualites/actualite/mise-a-jour-de-la-console-playstation-5-pro-pour-faciliter-lactivation-du-controle-parental
 FR Summary: Une mise à jour du logiciel système de la PlayStation 5 Pro (version 14.20.00) a été déployée pour faciliter l'activation du contrôle parental. Désormais, le contrôle parental sera proposé lors de la première mise en service de l'appareil, corrigeant une non-conformité détectée par l'ANFR concernant les utilisateurs mineurs. L'ANFR recommande aux propriétaires de PS5 Pro de s'assurer que cette mise à jour est installée pour garantir la protection des jeunes utilisateurs.
 EN Summary: A system software update for the PlayStation 5 Pro (version 14.20.00) has been released to simplify the activation of parental controls. Parental controls will now be offered during the initial setup of the device, addressing a non-compliance issue identified by the ANFR regarding minor users. The ANFR advises PS5 Pro owners to ensure this update is installed to protect young users.
